@@ -3,7 +3,7 @@
 Üretim hattında kamera görüntüsünden hatalı ürünü bulan, hatanın yerini gösteren ve kararı PLC'ye ileten bir
 kalite kontrol uygulaması. Python ile yazıldı; ekran kartı olmadan sıradan bir dizüstü bilgisayarda çalışır.
 
-> Bu depo tanıtım amaçlıdır; kaynak kod özeldir. Canlı gösterim ya da kod incelemesi için iletişime geçebilirsiniz.
+> Bu depo tanıtım amaçlıdır; kaynak kod özeldir. Canlı gösterim için iletişime geçebilirsiniz.
 
 ![Hat ekranı: bant benzetiminde parçalar art arda kontrol ediliyor](docs/hat_bant_benzetimi.gif)
 
